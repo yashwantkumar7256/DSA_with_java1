@@ -19,7 +19,7 @@ public class maxINRow {
 
 
             System.out.print(max);
-            System.out.println(i);
+//            System.out.println(i);
         }
 
     }
